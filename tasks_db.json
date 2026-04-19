@@ -1,0 +1,61 @@
+[
+    {
+        "titre": "Thèse Globale sur l'optimisation TSP",
+        "description": "Chapitres terminés: 3/6 (50%)",
+        "date_limite": "2026-12-01",
+        "priorite": "Haute",
+        "categorie": "Thèse",
+        "terminee": false,
+        "type": "Thèse",
+        "chapitres_termines": 3,
+        "total_chapitres": 6
+    },
+    {
+        "titre": "Solveur TSP",
+        "description": "Avancement: 75%",
+        "date_limite": "2026-05-15",
+        "priorite": "Haute",
+        "categorie": "Chapitre",
+        "terminee": false,
+        "type": "Chapitre",
+        "avancement": 75
+    },
+    {
+        "titre": "Article : Adaptive Multi-objective VRP Engine",
+        "description": "Soumission au journal: European Journal of Operational Research",
+        "date_limite": "2026-06-30",
+        "priorite": "Haute",
+        "categorie": "Publication",
+        "terminee": false,
+        "type": "Publication",
+        "journal": "European Journal of Operational Research"
+    },
+    {
+        "titre": "Préparation support Hackathon",
+        "description": "Finaliser les notebooks sur le Data Leakage et l'évaluation des modèles de régression pour les étudiants.",
+        "date_limite": "2026-04-18",
+        "priorite": "Haute",
+        "categorie": "Enseignement",
+        "terminee": true,
+        "type": "Tache"
+    },
+    {
+        "titre": "Point technique Routimize",
+        "description": "Réunion avec: Abdelmalek et Bassel",
+        "date_limite": "2026-04-20",
+        "priorite": "Moyenne",
+        "categorie": "Réunion",
+        "terminee": false,
+        "type": "Réunion",
+        "interlocuteur": "Abdelmalek et Bassel"
+    },
+    {
+        "titre": "Mise à jour de la signature mail pro",
+        "description": "S'assurer que la mention Co-founder and CTO est bien implémentée partout.",
+        "date_limite": "2026-04-10",
+        "priorite": "Basse",
+        "categorie": "Administratif",
+        "terminee": true,
+        "type": "Tache"
+    }
+]
